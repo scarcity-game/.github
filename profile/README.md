@@ -1,3 +1,3 @@
 ## Scarcity
 
-Scarcity is a rogue like game.
+Scarcity is a rogue-like game.
